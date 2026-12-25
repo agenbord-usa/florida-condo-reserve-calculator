@@ -1,0 +1,19 @@
+[
+  {"name": "one component", "units": 50, "inflationPct": 0,
+   "components": [{"name": "Roof", "cost": 300000, "remainingLife": 10, "balance": 100000}],
+   "expect": {"totalAnnual": 20000, "monthlyTotal": 1666.67, "monthlyPerUnit": 33.33, "fundedPct": 33.33}},
+  {"name": "inflation of 3 percent over two years", "units": 10, "inflationPct": 3,
+   "components": [{"name": "Paint", "cost": 100000, "remainingLife": 2, "balance": 0}],
+   "expect": {"totalAnnual": 53045, "monthlyTotal": 4420.42, "monthlyPerUnit": 442.04, "fundedPct": 0}},
+  {"name": "three components", "units": 60, "inflationPct": 0,
+   "components": [{"name": "Roof", "cost": 450000, "remainingLife": 8, "balance": 120000},
+                  {"name": "Plumbing", "cost": 350000, "remainingLife": 15, "balance": 40000},
+                  {"name": "Windows and exterior doors", "cost": 520000, "remainingLife": 14, "balance": 50000}],
+   "expect": {"totalAnnual": 95488.10, "monthlyTotal": 7957.34, "monthlyPerUnit": 132.62, "fundedPct": 15.91}},
+  {"name": "already fully funded", "units": 20, "inflationPct": 0,
+   "components": [{"name": "Pool", "cost": 80000, "remainingLife": 5, "balance": 95000}],
+   "expect": {"totalAnnual": 0, "monthlyTotal": 0, "monthlyPerUnit": 0, "fundedPct": 100}},
+  {"name": "half years round up and zero units count as one", "units": 0, "inflationPct": 0,
+   "components": [{"name": "Elevator", "cost": 120000, "remainingLife": 2.5, "balance": 0}],
+   "expect": {"totalAnnual": 40000, "monthlyTotal": 3333.33, "monthlyPerUnit": 3333.33, "fundedPct": 0}}
+]

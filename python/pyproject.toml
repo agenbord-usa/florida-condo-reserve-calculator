@@ -1,0 +1,22 @@
+[build-system]
+requires = ["uv_build>=0.13,<0.14"]
+build-backend = "uv_build"
+
+[project]
+name = "condo-reserves"
+version = "1.0.0"
+description = "Straight-line reserve funding for condo associations: yearly, monthly and per-unit contributions."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.9"
+authors = [{ name = "Agenbord LLC", email = "info@agenbord.co" }]
+keywords = ["condo", "hoa", "reserves", "sirs", "reserve-study", "florida"]
+
+[project.urls]
+Homepage = "https://agenbord.co/florida-condo-reserve-calculator"
+Source = "https://github.com/agenbord-usa/florida-condo-reserve-calculator"
+
+[tool.uv.build-backend]
+module-name = "condo_reserves"
+module-root = ""

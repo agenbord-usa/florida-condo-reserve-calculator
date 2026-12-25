@@ -1,0 +1,22 @@
+{
+  "name": "florida-condo-reserve-calculator",
+  "version": "1.0.0",
+  "description": "Straight-line reserve funding for Florida condo associations: annual, monthly and per-unit contributions from cost, remaining life and current balance.",
+  "type": "module",
+  "exports": "./index.js",
+  "files": ["index.js"],
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "homepage": "https://agenbord.co/florida-condo-reserve-calculator",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/agenbord-usa/florida-condo-reserve-calculator.git"
+  },
+  "keywords": ["florida", "condo", "hoa", "reserves", "sirs", "reserve-study", "calculator"],
+  "license": "MIT",
+  "author": "Agenbord LLC"
+}
